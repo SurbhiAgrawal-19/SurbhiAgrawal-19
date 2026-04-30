@@ -13,7 +13,6 @@
 
 - 👨‍💻 All of my projects are available at [https://github.com/SurbhiAgrawal-19](https://github.com/SurbhiAgrawal-19)
 
-- 📝 I regularly write articles on [Not writing yet,but planning to start soon](Not writing yet,but planning to start soon)
 
 - 💬 Ask me about **Java,OOPs,HTML,CSS,JavaScript**
 
